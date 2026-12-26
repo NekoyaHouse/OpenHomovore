@@ -1,0 +1,31 @@
+# gradle
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+*.launch
+.settings/
+.classpath
+.project
+bin/
+
+# intellij
+.idea/
+*.ipr
+*.iml
+*.iws
+
+# vscode
+.vscode/
+
+# fabric / minecraft
+run/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
